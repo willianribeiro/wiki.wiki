@@ -1,5 +1,6 @@
-Fonte: https://tecadmin.net/format-usb-in-linux/
+# Como formatar um pendrive
 
+Source: https://tecadmin.net/format-usb-in-linux/
 
 ## 1. Insert USB and Identify Volume
 
@@ -29,15 +30,12 @@ Now use one of following command as per file system you want. To format a USB dr
 
 `$ sudo mkfs.vfat /dev/sdc1`
 
-
 **Format with NTFS FileSystem:**
 
 `$ sudo mkfs.ntfs /dev/sdc1`
 
-
 **Format with EXT4 FileSystem:**
 
 `$ sudo mkfs.ext4 /dev/sdc1`
-
 
 Similarly you can format USB Flash drive with any required file system.
